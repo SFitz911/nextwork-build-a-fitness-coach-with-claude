@@ -1,0 +1,44 @@
+{
+ "title": "My fitness coach chat (local stand-in)",
+ "out": "docs/transcript.md",
+ "artifacts": true,
+ "steps": [
+  {
+   "heading": "Who I'm coaching (made-up person)"
+  },
+  {
+   "instructions": "You coach one person, Sam. Be direct and practical. When something you need is missing, ask before you plan. Keep every plan inside Sam's time, kit and money."
+  },
+  {
+   "say": "Here's Sam, a made-up client: 31, about 5'9\" and 172 lb, desk job, walks a bit but doesn't train. Wants to put on muscle over the next 12 weeks. Can lift four days a week at a full gym. No injuries. Eats anything, about $70 a week for food.\n\nDon't write any plan yet. Tell me back what you understood and ask me the two or three things you'd most need to know first."
+  },
+  {
+   "say": "Answers: he's done some machine work before but never free weights; sessions can be about an hour except Wednesday, which is 30 minutes; he cooks on Sundays and doesn't like fish."
+  },
+  {
+   "say": "Now sum Sam up in a short block of standing instructions I could paste into a project so you remember him in every new chat. Keep it under 120 words."
+  },
+  {
+   "heading": "Training plan and a tracker page"
+  },
+  {
+   "say": "Write Sam's four-day week: day names, exercises, sets x reps, and a five-minute warm-up for each day. Keep Wednesday to 30 minutes."
+  },
+  {
+   "say": "Turn that week into a single self-contained HTML page Sam can open on his phone: one card per day, a tick box per set, and a counter of sets done this week stored in localStorage. One html code block only."
+  },
+  {
+   "say": "Swap barbell rows for one-arm dumbbell rows, and give the page a different colour per muscle group. Send the full updated HTML."
+  },
+  {
+   "heading": "Food for the week"
+  },
+  {
+   "say": "Give Sam a 7-day eating plan that fits $70 and no fish: breakfast in under 10 minutes, lunch, dinner, one snack. Put a daily calorie and protein target at the top and explain in one line how you picked them."
+  },
+  {
+   "say": "Make a shopping list for that week grouped by aisle (produce, dairy, meat, dry goods) with amounts and a rough price per line, and the total. If it's over $70, change something and say what."
+  }
+ ],
+ "note": "This stands in for the vendor's chat app. The prompts are my own words, written for a made-up person; none are copied from the guide."
+}
